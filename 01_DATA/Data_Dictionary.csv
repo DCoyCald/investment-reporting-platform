@@ -1,0 +1,12 @@
+﻿Table_Name,Description
+Dim_Funds,Datos maestros de fondos
+Dim_Portfolios,Datos maestros de carteras
+Dim_Assets,Catalogo de activos
+Dim_Date,Calendario
+Dim_Benchmarks,Indices de referencia
+Fact_Prices,Precios historicos diarios
+Fact_Portfolio_Holdings,Composicion mensual de carteras
+Fact_Bond_Data,Datos de bonos
+Fact_Derivatives,Exposicion a derivados
+Fact_Benchmarks,Historico de benchmarks
+Fact_Returns,Rentabilidades mensuales

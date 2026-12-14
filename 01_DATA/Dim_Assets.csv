@@ -1,0 +1,42 @@
+﻿Asset_ID,Asset_Name,Asset_Type,Currency,Country,Region,Sector,ISIN
+F001,Global Equity Fund,Fund,EUR,Global,Global,Diversified,SYNF001
+F002,European Equity Fund,Fund,EUR,Global,Global,Diversified,SYNF002
+F003,US Growth Fund,Fund,USD,Global,Global,Diversified,SYNF003
+F004,Emerging Markets Fund,Fund,USD,Global,Global,Diversified,SYNF004
+F005,Global Bond Fund,Fund,EUR,Global,Global,Diversified,SYNF005
+F006,Euro Corporate Bond,Fund,EUR,Global,Global,Diversified,SYNF006
+F007,Government Bond Fund,Fund,EUR,Global,Global,Diversified,SYNF007
+F008,Multi Asset Growth,Fund,EUR,Global,Global,Diversified,SYNF008
+F009,Balanced Allocation,Fund,EUR,Global,Global,Diversified,SYNF009
+F010,Conservative Allocation,Fund,EUR,Global,Global,Diversified,SYNF010
+E001,MSCI World ETF,ETF,USD,Global,Global,Equity,SYNE001
+E002,S&P 500 ETF,ETF,USD,USA,USA,Equity,SYNE002
+E003,Euro Stoxx 50 ETF,ETF,EUR,Europe,Europe,Equity,SYNE003
+E004,Emerging Markets ETF,ETF,USD,Global,Global,Equity,SYNE004
+E005,Nasdaq 100 ETF,ETF,USD,USA,USA,Equity,SYNE005
+E006,Global Aggregate Bond ETF,ETF,EUR,Global,Global,Fixed Income,SYNE006
+E007,Euro Corporate ETF,ETF,EUR,Europe,Europe,Fixed Income,SYNE007
+E008,US Treasury ETF,ETF,USD,USA,USA,Fixed Income,SYNE008
+E009,European Small Cap ETF,ETF,EUR,Europe,Europe,Equity,SYNE009
+E010,Global High Yield ETF,ETF,USD,Global,Global,Fixed Income,SYNE010
+B001,Synthetic Bond 01,Bond,EUR,France,Europe,Government,SYNB001
+B002,Synthetic Bond 02,Bond,EUR,Spain,Europe,Government,SYNB002
+B003,Synthetic Bond 03,Bond,EUR,Italy,Europe,Government,SYNB003
+B004,Synthetic Bond 04,Bond,USD,USA,North America,Government,SYNB004
+B005,Synthetic Bond 05,Bond,EUR,Germany,Europe,Government,SYNB005
+B006,Synthetic Bond 06,Bond,EUR,France,Europe,Government,SYNB006
+B007,Synthetic Bond 07,Bond,EUR,Spain,Europe,Government,SYNB007
+B008,Synthetic Bond 08,Bond,EUR,Italy,Europe,Government,SYNB008
+B009,Synthetic Bond 09,Bond,USD,USA,North America,Government,SYNB009
+B010,Synthetic Bond 10,Bond,EUR,Germany,Europe,Government,SYNB010
+B011,Synthetic Bond 11,Bond,EUR,France,Europe,Corporate,SYNB011
+B012,Synthetic Bond 12,Bond,EUR,Spain,Europe,Corporate,SYNB012
+B013,Synthetic Bond 13,Bond,EUR,Italy,Europe,Corporate,SYNB013
+B014,Synthetic Bond 14,Bond,USD,USA,North America,Corporate,SYNB014
+B015,Synthetic Bond 15,Bond,EUR,Germany,Europe,Corporate,SYNB015
+B016,Synthetic Bond 16,Bond,EUR,France,Europe,Corporate,SYNB016
+B017,Synthetic Bond 17,Bond,EUR,Spain,Europe,Corporate,SYNB017
+B018,Synthetic Bond 18,Bond,EUR,Italy,Europe,Corporate,SYNB018
+B019,Synthetic Bond 19,Bond,USD,USA,North America,Corporate,SYNB019
+B020,Synthetic Bond 20,Bond,EUR,Germany,Europe,Corporate,SYNB020
+C001,Cash and Equivalents,Cash,EUR,Global,Global,Cash,SYN-CASH

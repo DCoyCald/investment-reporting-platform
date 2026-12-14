@@ -1,0 +1,11 @@
+﻿Fund_ID,Fund_Name,Category,Currency,Risk_Profile,Benchmark_ID,Inception_Date,Management_Fee,Manager,Status
+F001,Global Equity Fund,Global Equity,EUR,High,BM01,2020-01-01,0.00797,Synthetic Asset Management,Active
+F002,European Equity Fund,European Equity,EUR,High,BM02,2020-01-01,0.008,Synthetic Asset Management,Active
+F003,US Growth Fund,US Equity,USD,High,BM03,2020-01-01,0.01135,Synthetic Asset Management,Active
+F004,Emerging Markets Fund,Emerging Markets,USD,High,BM04,2020-01-01,0.01058,Synthetic Asset Management,Active
+F005,Global Bond Fund,Global Fixed Income,EUR,Medium,BM05,2020-01-01,0.01493,Synthetic Asset Management,Active
+F006,Euro Corporate Bond,Corporate Bonds,EUR,Medium,BM06,2020-01-01,0.01621,Synthetic Asset Management,Active
+F007,Government Bond Fund,Government Bonds,EUR,Low,BM07,2020-01-01,0.01231,Synthetic Asset Management,Active
+F008,Multi Asset Growth,Multi Asset,EUR,High,BM08,2020-01-01,0.00568,Synthetic Asset Management,Active
+F009,Balanced Allocation,Multi Asset,EUR,Medium,BM09,2020-01-01,0.00882,Synthetic Asset Management,Active
+F010,Conservative Allocation,Multi Asset,EUR,Low,BM10,2020-01-01,0.00693,Synthetic Asset Management,Active

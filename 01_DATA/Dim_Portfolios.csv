@@ -1,0 +1,6 @@
+﻿Portfolio_ID,Portfolio_Name,Risk_Profile,Strategy,Base_Currency,Inception_Date,Status
+P001,Growth Portfolio,Aggressive,Growth,EUR,2022-01-01,Active
+P002,Balanced Portfolio,Moderate,Balanced,EUR,2022-01-01,Active
+P003,Defensive Portfolio,Conservative,Defensive,EUR,2022-01-01,Active
+P004,Income Portfolio,Moderate,Income,EUR,2022-01-01,Active
+P005,Global Diversified Portfolio,Moderate,Global,EUR,2022-01-01,Active

@@ -1,0 +1,11 @@
+﻿Benchmark_ID,Benchmark_Name,Currency,Benchmark_Type
+BM01,MSCI World,EUR,Synthetic Index
+BM02,STOXX Europe 600,EUR,Synthetic Index
+BM03,S&P 500,EUR,Synthetic Index
+BM04,MSCI Emerging Markets,EUR,Synthetic Index
+BM05,Global Aggregate,EUR,Synthetic Index
+BM06,Euro Corporate Bond,EUR,Synthetic Index
+BM07,Euro Government Bond,EUR,Synthetic Index
+BM08,Multi Asset Growth Index,EUR,Synthetic Index
+BM09,Balanced Composite,EUR,Synthetic Index
+BM10,Conservative Composite,EUR,Synthetic Index
