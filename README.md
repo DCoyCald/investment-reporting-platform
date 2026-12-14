@@ -74,9 +74,9 @@ Matplotlib	Financial charts and visualizations
 ReportLab	Automated PDF report generation
 CSV	Structured synthetic financial datasets
 Git / GitHub	Version control and project management
-Project Architecture
+Project Structure
 
-The project follows a modular structure, separating financial datasets, analytical logic, dashboard components, reporting functionality and documentation.
+The project follows a modular architecture, separating financial datasets, analytical components, reporting functionality and documentation.
 
 text
 INVESTMENT_REPORTING/
@@ -114,13 +114,13 @@ INVESTMENT_REPORTING/
 ├── .gitignore
 └── README.md
 Core Modules
-Module	Responsibility
-generar_datos.py	Generates synthetic financial datasets, including funds, benchmarks, prices, holdings, bonds and derivatives.
-analytics.py	Core financial data processing engine and fund and portfolio reporting functions.
-advanced_analytics.py	Advanced investment performance and risk calculations.
-app.py	Interactive Streamlit dashboard and analytical interface.
-pdf_generator.py	Individual investment fund PDF report generation.
-consolidated_report.py	Consolidated reporting across fund performance, portfolio allocation, fixed income and derivatives.
+File	Description
+generar_datos.py	Synthetic financial data generation.
+analytics.py	Core financial data processing and reporting engine.
+advanced_analytics.py	Advanced performance and risk calculations.
+app.py	Interactive Streamlit dashboard.
+pdf_generator.py	Individual investment fund PDF reports.
+consolidated_report.py	Consolidated financial reporting.
 Installation & Setup
 Prerequisites
 Python 3.10 or higher.
