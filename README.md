@@ -1,9 +1,5 @@
 Investment Reporting Platform
-Investment Analytics · Portfolio Management · Financial Reporting
-
-<p align="center">
- <strong>A Python-based platform for investment analytics, portfolio monitoring and automated financial reporting.</strong>
-</p>
+Investment Analytics | Portfolio Management | Financial Reporting
 
 <p align="center">
  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" />
@@ -19,13 +15,13 @@ Investment Reporting Platform is an end-to-end investment analytics and financia
 
 The platform provides a centralized environment to monitor investment funds, analyze portfolio performance, evaluate investment risk and generate automated financial reports.
 
-Combining financial data processing, portfolio analytics, fixed income calculations and derivatives exposure monitoring, the application transforms structured investment datasets into actionable insights and professional reporting outputs.
+By combining financial data processing, portfolio analytics, fixed income calculations and derivatives exposure monitoring, the application transforms structured investment datasets into meaningful financial insights.
 
-Through an interactive Streamlit dashboard, users can explore fund performance, examine portfolio composition and generate individual or consolidated PDF reports for specific reporting dates.
+Through an interactive Streamlit dashboard, users can explore fund performance, analyze portfolio composition and generate individual or consolidated PDF reports for specific reporting dates.
 
-The project simulates the analytical and reporting workflows commonly found in asset management companies and investment operations teams.
+The project simulates analytical and reporting workflows commonly found in asset management companies and investment operations teams.
 
-Data disclaimer: All datasets are synthetic and created exclusively for educational, analytical and demonstration purposes.
+Data Disclaimer: All datasets are synthetic and generated exclusively for educational, analytical and demonstration purposes.
 Key Features
 1. Investment Fund Analytics
 Fund-level performance monitoring.
@@ -65,73 +61,53 @@ Historical reporting date selection.
 Financial tables and graphical visualizations.
 Integrated fund, portfolio, fixed income and derivatives reporting.
 Technology Stack
-Technology	Application
+Technology	Purpose
 Python	Core programming language
 Pandas	Financial data processing and manipulation
 NumPy	Numerical and statistical calculations
 Streamlit	Interactive analytical dashboard
 Matplotlib	Financial charts and visualizations
 ReportLab	Automated PDF report generation
-CSV	Structured synthetic financial datasets
-Git / GitHub	Version control and project management
+CSV	Structured financial datasets
+Git / GitHub	Version control and project hosting
 Project Structure
 
-The project follows a modular architecture, separating financial datasets, analytical components, reporting functionality and documentation.
+The repository is organized into modular components, separating financial datasets, application logic, analytical functionality, reporting outputs and documentation.
 
-text
-INVESTMENT_REPORTING/
-│
-├── 01_DATA/
-│   ├── Data_Dictionary.csv
-│   ├── Dim_Assets.csv
-│   ├── Dim_Benchmarks.csv
-│   ├── Dim_Date.csv
-│   ├── Dim_Funds.csv
-│   ├── Dim_Portfolios.csv
-│   ├── Fact_Benchmarks.csv
-│   ├── Fact_Bond_Data.csv
-│   ├── Fact_Derivatives.csv
-│   ├── Fact_Portfolio_Holdings.csv
-│   ├── Fact_Prices.csv
-│   └── Fact_Returns.csv
-│
-├── 02_APP/
-│   ├── app.py
-│   ├── analytics.py
-│   ├── advanced_analytics.py
-│   ├── pdf_generator.py
-│   └── consolidated_report.py
-│
-├── 04_CHARTS/
-│
-├── 05_OUTPUT/
-│
-├── 06_DOCUMENTATION/
-│   └── methodology.md
-│
-├── generar_datos.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-Core Modules
+Main Directories
+Directory	Description
+01_DATA/	Synthetic financial datasets covering funds, portfolios, assets, benchmarks, prices, returns, bonds and derivatives.
+02_APP/	Application modules, financial analytics engine, Streamlit dashboard and PDF reporting functionality.
+04_CHARTS/	Financial charts and data visualizations.
+05_OUTPUT/	Generated PDF reports and reporting outputs.
+06_DOCUMENTATION/	Technical documentation and financial calculation methodologies.
+Root Files
 File	Description
-generar_datos.py	Synthetic financial data generation.
-analytics.py	Core financial data processing and reporting engine.
-advanced_analytics.py	Advanced performance and risk calculations.
+generar_datos.py	Synthetic financial data generation script.
+requirements.txt	Python dependencies.
+.gitignore	Git configuration and excluded files.
+README.md	Project documentation.
+Application Modules
+
+Located in 02_APP/:
+
+Module	Functionality
 app.py	Interactive Streamlit dashboard.
-pdf_generator.py	Individual investment fund PDF reports.
-consolidated_report.py	Consolidated financial reporting.
+analytics.py	Core financial data processing and reporting engine.
+advanced_analytics.py	Advanced investment performance and risk analytics.
+pdf_generator.py	Individual investment fund PDF report generation.
+consolidated_report.py	Consolidated financial reporting across funds, portfolios, fixed income and derivatives.
 Installation & Setup
 Prerequisites
 Python 3.10 or higher.
 pip package manager.
 Git.
 macOS, Windows or Linux.
-1. Clone the repository
+1. Clone the Repository
 bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd INVESTMENT_REPORTING
-2. Create a virtual environment
+2. Create a Virtual Environment
 
 macOS / Linux
 
@@ -145,10 +121,10 @@ Windows
 bash
 python -m venv .venv
 .venv\Scripts\activate
-3. Install dependencies
+3. Install Dependencies
 bash
 pip install -r requirements.txt
-4. Launch the application
+4. Launch the Application
 bash
 streamlit run 02_APP/app.py
 
@@ -157,7 +133,7 @@ The application will automatically open in your default browser.
 
 Automated PDF Reporting
 
-The platform supports both individual fund reporting and consolidated investment reporting.
+The platform supports individual fund reporting and consolidated investment reporting.
 
 Consolidated Report Generation
 
@@ -169,7 +145,9 @@ PYTHONPATH=02_APP python -c "from consolidated_report import generate_consolidat
 
 The generated PDF report is saved in the project's output directory.
 
-Reporting functionality includes:
+Reporting Components
+
+Consolidated reports include:
 
 Investment fund performance.
 Portfolio composition and allocation.
@@ -186,7 +164,7 @@ Dim_Funds	Investment fund reference information.
 Dim_Portfolios	Portfolio identification and attributes.
 Dim_Assets	Financial instrument reference data.
 Dim_Benchmarks	Benchmark reference information.
-Dim_Date	Reporting and historical date dimension.
+Dim_Date	Historical and reporting date dimension.
 Fact Tables
 Dataset	Description
 Fact_Prices	Historical asset prices and NAV information.
@@ -202,10 +180,7 @@ Documentation
 
 Additional technical and analytical documentation is available in:
 
-text
-06_DOCUMENTATION/
-└── methodology.md
-
+06_DOCUMENTATION/methodology.md
 
 This document provides further information about the financial methodologies and analytical calculations implemented in the platform.
 
@@ -221,8 +196,7 @@ Author
 
 Investment Analytics & Financial Reporting Project
 
-Focus areas:
-
+Areas of Expertise Demonstrated
 Investment Fund Analytics
 Portfolio Management
 Performance Measurement
